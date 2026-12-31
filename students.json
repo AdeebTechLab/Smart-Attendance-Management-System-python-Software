@@ -1,0 +1,65 @@
+{
+    "STU-D718BC7B16D4": {
+        "name": "Ali",
+        "department": "DIT",
+        "class_name": "FA-IT",
+        "section": "B",
+        "roll_no": "03"
+    },
+    "STU-ED2746FFF0B5": {
+        "name": "Ahmed",
+        "department": "DIT",
+        "class_name": "DIT",
+        "section": "A",
+        "roll_no": "01"
+    },
+    "STU-7DBA6B842D93": {
+        "name": "Usama",
+        "department": "DIT",
+        "class_name": "DIT",
+        "section": "B",
+        "roll_no": "01"
+    },
+    "STU-7E0B9605108E": {
+        "name": "Umais",
+        "department": "DIT",
+        "class_name": "DIT",
+        "section": "B",
+        "roll_no": "02"
+    },
+    "STU-C1F9D92BF19A": {
+        "name": "Ahsan",
+        "department": "FA-IT",
+        "class_name": "FA-IT",
+        "section": "A",
+        "roll_no": "01"
+    },
+    "STU-64F7EC1FE5E7": {
+        "name": "Noman",
+        "department": "FA-IT",
+        "class_name": "FA-IT",
+        "section": "A",
+        "roll_no": "02"
+    },
+    "STU-C9CFAE7D6DAF": {
+        "name": "Umar",
+        "department": "FA-IT",
+        "class_name": "FA-IT",
+        "section": "B",
+        "roll_no": "01"
+    },
+    "STU-0FF0467A8C1D": {
+        "name": "Usman",
+        "department": "DIT",
+        "class_name": "DIT",
+        "section": "B",
+        "roll_no": "03"
+    },
+    "STU-51226215ADC6": {
+        "name": "Faizan",
+        "department": "FA-IT",
+        "class_name": "FA-IT",
+        "section": "A",
+        "roll_no": "03"
+    }
+}

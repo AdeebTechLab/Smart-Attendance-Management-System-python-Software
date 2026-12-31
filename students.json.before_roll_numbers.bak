@@ -1,0 +1,38 @@
+{
+    "02": {
+        "name": "AHMED",
+        "department": "DIT",
+        "class_name": "ICS",
+        "section": "A"
+    },
+    "04": {
+        "name": "Faizan",
+        "department": "ICS",
+        "class_name": "ICS",
+        "section": "A"
+    },
+    "05": {
+        "name": "Awais",
+        "department": "ICS",
+        "class_name": "ICS",
+        "section": "A"
+    },
+    "06": {
+        "name": "Shahzaib",
+        "department": "DIT",
+        "class_name": "DIT",
+        "section": "B"
+    },
+    "08": {
+        "name": "Umer salar",
+        "department": "FA-IT",
+        "class_name": "FA-IT",
+        "section": "A"
+    },
+    "01": {
+        "name": "Ali",
+        "department": "DIT",
+        "class_name": "DIT",
+        "section": "A"
+    }
+}
